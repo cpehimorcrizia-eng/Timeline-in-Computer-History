@@ -1,0 +1,82 @@
+body {
+  font-family: "Inter", sans-serif;
+  background: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.hero {
+  background: linear-gradient(135deg, #212529, #495057);
+  border-bottom: 4px solid #343a40;
+}
+
+.timeline-controls input[type=range] {
+  width: 200px;
+}
+
+.card {
+  border-radius: 1rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-weight: 600;
+  color: #212529;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: #495057;
+}
+
+.badge {
+  font-weight: 600;
+}
+
+#timeline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: flex-start;
+  margin-top: 1rem;
+}
+
+.timeline-item {
+  background: white;
+  border: 1px solid #dee2e6;
+  padding: 0.6rem 1rem;
+  border-radius: 1rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.timeline-item:hover {
+  background: #e9ecef;
+}
+
+.modal-content {
+  border-radius: 1rem;
+}
+
+footer {
+  border-top: 1px solid #dee2e6;
+  background: #f1f3f5;
+}
+
+input#searchInput {
+  width: 200px;
+}
+
+@media (max-width: 768px) {
+  input#searchInput {
+    width: 100%;
+    margin-bottom: 0.5rem;
+  }
+}
